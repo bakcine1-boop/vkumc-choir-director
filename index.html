@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>성가대 지휘자 모집 | Choir Director · Virginia Korean UMC</title>
+<meta name="description" content="버지니아 한인연합감리교회가 새 성가대를 세우고 이끌어 갈 파트타임 지휘자를 모십니다. Virginia Korean UMC is seeking a part-time Choir Director.">
+<meta property="og:title" content="파트타임 성가대 지휘자 모집 | Part-Time Choir Director">
+<meta property="og:description" content="버지니아 한인연합감리교회 · Suffolk, Virginia · 주 약 10시간 · 주 $250">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#14181f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --ink:#14181f; --ink-2:#3a404b; --mute:#6f7480; --line:#e3ded4; --line-2:#d3ccbf;
+  --paper:#f7f4ee; --card:#fffdf9; --brass:#9c7b45; --brass-2:#b8955a; --night:#12161d;
+  --ok:#2f6b4f; --err:#a3402f;
+  --serif:"Noto Serif KR","Cormorant Garamond",serif;
+  --latin:"Cormorant Garamond","Noto Serif KR",serif;
+  --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.7;letter-spacing:-.01em;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+[data-lang="ko"] .en-only{display:none!important}
+[data-lang="en"] .ko-only{display:none!important}
+
+/* top bar */
+.top{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.top.solid{background:rgba(247,244,238,.92);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-color:var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;flex-direction:column;line-height:1.2;text-decoration:none}
+.brand b{font-family:var(--serif);font-weight:500;font-size:15px;letter-spacing:-.02em}
+.brand small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.top:not(.solid) .brand{color:#f3efe7}.top:not(.solid) .brand small{color:rgba(243,239,231,.6)}
+.top-r{display:flex;gap:10px;align-items:center}
+.lang{display:inline-flex;border:1px solid var(--line-2);border-radius:999px;padding:3px;background:rgba(255,255,255,.5)}
+.top:not(.solid) .lang{border-color:rgba(255,255,255,.25);background:rgba(255,255,255,.06)}
+.lang button{all:unset;cursor:pointer;font-size:12px;font-weight:600;letter-spacing:.06em;padding:5px 12px;border-radius:999px;color:var(--mute)}
+.top:not(.solid) .lang button{color:rgba(243,239,231,.65)}
+.lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.top:not(.solid) .lang button[aria-pressed="true"]{background:#f3efe7;color:var(--ink)}
+.btn-top{font-size:13px;font-weight:600;text-decoration:none;padding:8px 16px;border-radius:999px;background:var(--ink);color:#fff}
+.top:not(.solid) .btn-top{background:#f3efe7;color:var(--ink)}
+
+/* hero */
+.hero{position:relative;background:var(--night);color:#f3efe7;overflow:hidden;padding:150px 0 96px}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(1200px 600px at 85% -10%,rgba(184,149,90,.22),transparent 60%),radial-gradient(900px 500px at -10% 110%,rgba(80,96,130,.25),transparent 60%)}
+.staff{margin:72px 0 0;opacity:.22;pointer-events:none}
+.staff span{display:block;height:1px;background:linear-gradient(90deg,#d9c39a,rgba(217,195,154,.15));margin-bottom:9px}
+.hero .wrap{position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass-2);font-weight:600}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(34px,5.6vw,68px);line-height:1.22;letter-spacing:-.035em;margin:22px 0 22px;max-width:15em}
+.hero h1 em{font-style:normal;color:#e0c999}
+.hero .en-h{font-family:var(--latin);font-weight:500;letter-spacing:-.01em;line-height:1.1;font-size:clamp(40px,6.4vw,80px)}
+.hero .en-h i{color:#e0c999}
+.hero p.lead{max-width:560px;color:rgba(243,239,231,.78);font-size:17px;margin:0 0 40px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;cursor:pointer;border:0;font:inherit;font-weight:600;font-size:15px;text-decoration:none;border-radius:999px;padding:15px 26px;transition:transform .15s,background .2s,box-shadow .2s}
+.btn:active{transform:translateY(1px)}
+.btn-gold{background:#e0c999;color:var(--night)}
+.btn-gold:hover{background:#ead6ad}
+.btn-ghost{background:transparent;color:#f3efe7;border:1px solid rgba(243,239,231,.3)}
+.btn-ghost:hover{border-color:rgba(243,239,231,.7)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:#262c37}
+.btn-line{background:transparent;color:var(--ink);border:1px solid var(--line-2)}
+.btn-line:hover{border-color:var(--ink)}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.facts{margin-top:0;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(243,239,231,.16)}
+.fact{padding:22px 20px 0 0}
+.fact+.fact{padding-left:22px;border-left:1px solid rgba(243,239,231,.12)}
+.fact dt{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(243,239,231,.5);margin-bottom:6px}
+.fact dd{margin:0;font-family:var(--serif);font-size:20px;letter-spacing:-.02em}
+.fact dd small{display:block;font-family:var(--sans);font-size:12.5px;color:rgba(243,239,231,.55);letter-spacing:0;margin-top:2px}
+
+/* sections */
+section.block{padding:104px 0;border-bottom:1px solid var(--line)}
+.sec-head{display:grid;grid-template-columns:280px 1fr;gap:48px;align-items:start}
+.sec-label{position:sticky;top:96px}
+.sec-label .num{font-family:var(--latin);font-size:15px;color:var(--brass);letter-spacing:.08em}
+.sec-label h2{font-family:var(--serif);font-weight:500;font-size:30px;letter-spacing:-.03em;line-height:1.3;margin:8px 0 0}
+.sec-label p{color:var(--mute);font-size:14px;margin:10px 0 0}
+.intro-text{font-family:var(--serif);font-size:clamp(20px,2.3vw,26px);line-height:1.75;letter-spacing:-.025em;color:var(--ink);margin:0}
+.list{list-style:none;margin:0;padding:0;counter-reset:n}
+.list li{counter-increment:n;display:grid;grid-template-columns:56px 1fr;gap:8px;padding:22px 0;border-top:1px solid var(--line);font-size:17px}
+.list li:last-child{border-bottom:1px solid var(--line)}
+.list li::before{content:counter(n,decimal-leading-zero);font-family:var(--latin);font-size:18px;color:var(--brass);line-height:1.6}
+.terms{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.term{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 26px 24px}
+.term dt{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.term dd{margin:8px 0 0;font-family:var(--serif);font-size:22px;letter-spacing:-.025em;line-height:1.45}
+.term dd small{display:block;font-family:var(--sans);font-size:14px;color:var(--mute);letter-spacing:-.01em;margin-top:6px;line-height:1.6}
+.term.wide{grid-column:1/-1}
+.term.wide dd{font-family:var(--sans);font-size:16px;color:var(--ink-2);line-height:1.75;letter-spacing:-.01em}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brass);border:1px solid rgba(156,123,69,.4);border-radius:999px;padding:2px 9px;margin-left:8px;vertical-align:2px}
+.steps-how{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.how{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px}
+.how .k{font-family:var(--latin);color:var(--brass);font-size:15px;letter-spacing:.08em}
+.how h3{font-family:var(--serif);font-weight:500;font-size:21px;letter-spacing:-.025em;margin:6px 0 8px}
+.how p{margin:0;color:var(--ink-2)}
+.mail{font-weight:600;text-decoration:none;border-bottom:1px solid var(--brass-2)}
+
+/* application */
+#apply{padding:104px 0 120px;background:linear-gradient(180deg,var(--paper),#efeae1)}
+.app{max-width:780px;margin:0 auto}
+.app-head{text-align:center;margin-bottom:40px}
+.app-head h2{font-family:var(--serif);font-weight:500;font-size:clamp(28px,3.6vw,40px);letter-spacing:-.035em;margin:12px 0 8px;line-height:1.3}
+.app-head p{color:var(--mute);margin:0}
+.progress{display:flex;gap:6px;margin:0 0 14px}
+.progress i{flex:1;height:3px;border-radius:3px;background:var(--line-2);transition:background .3s}
+.progress i.on{background:var(--ink)}
+.prog-meta{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-bottom:18px}
+.prog-meta b{color:var(--ink);font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:44px 44px 36px;box-shadow:0 1px 0 rgba(20,24,31,.02),0 24px 60px -32px rgba(20,24,31,.18)}
+.step{display:none;animation:fade .35s ease}
+.step.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.step-title{font-family:var(--serif);font-weight:500;font-size:24px;letter-spacing:-.03em;margin:0 0 4px}
+.step-sub{color:var(--mute);font-size:14px;margin:0 0 28px}
+.field{margin:0 0 28px}
+.field:last-child{margin-bottom:8px}
+.field label.q, .field .q{display:block;font-size:15.5px;font-weight:600;color:var(--ink);line-height:1.6;margin-bottom:10px}
+.req{color:var(--brass);margin-left:3px}
+.opt{font-weight:500;color:var(--mute);font-size:12.5px;margin-left:6px}
+input[type=text],input[type=email],input[type=tel],input[type=date],textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--line-2);border-radius:12px;padding:13px 15px;transition:border-color .15s,box-shadow .15s;-webkit-appearance:none;appearance:none}
+textarea{min-height:128px;resize:vertical;line-height:1.65}
+input:focus,textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 4px rgba(20,24,31,.07)}
+.field.invalid input,.field.invalid textarea{border-color:var(--err)}
+.field .msg{display:none;color:var(--err);font-size:13px;margin-top:7px}
+.field.invalid .msg{display:block}
+.choices{display:grid;gap:10px}
+.choice{position:relative;display:flex;gap:12px;align-items:flex-start;padding:15px 16px;border:1px solid var(--line-2);border-radius:12px;background:#fff;cursor:pointer;transition:border-color .15s,background .15s;font-size:15.5px}
+.choice:hover{border-color:#a9a294}
+.choice input{position:absolute;opacity:0;pointer-events:none}
+.choice .dot{flex:none;width:20px;height:20px;margin-top:2px;border:1.5px solid #a9a294;border-radius:50%;display:grid;place-items:center;transition:all .15s}
+.choice.cb .dot{border-radius:6px}
+.choice input:checked + .dot{border-color:var(--ink);background:var(--ink)}
+.choice input:checked + .dot::after{content:"";width:7px;height:7px;border-radius:50%;background:#fff}
+.choice.cb input:checked + .dot::after{width:10px;height:6px;border-radius:0;background:none;border:2px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+.choice:has(input:checked){border-color:var(--ink);background:#faf8f3}
+.choice input:focus-visible + .dot{box-shadow:0 0 0 4px rgba(20,24,31,.12)}
+.sig{display:grid;grid-template-columns:200px 1fr;gap:12px}
+.note{background:#f4efe5;border-radius:14px;padding:16px 18px;font-size:14px;color:var(--ink-2);margin:0 0 26px}
+.nav{display:flex;justify-content:space-between;align-items:center;margin-top:30px;padding-top:24px;border-top:1px solid var(--line)}
+.saved{font-size:12.5px;color:var(--mute)}
+.nav-r{display:flex;gap:10px}
+.err-box{display:none;margin-top:16px;background:#fbeeea;color:var(--err);border-radius:12px;padding:14px 16px;font-size:14px}
+.done{display:none;text-align:center;padding:24px 4px 8px}
+.done .mark{width:64px;height:64px;border-radius:50%;margin:0 auto 22px;display:grid;place-items:center;background:var(--ink);color:#e0c999}
+.done h3{font-family:var(--serif);font-weight:500;font-size:28px;letter-spacing:-.03em;margin:0 0 10px}
+.done p{color:var(--ink-2);max-width:520px;margin:0 auto 10px}
+.done .next{margin:28px auto 0;max-width:520px;text-align:left;background:#f4efe5;border-radius:16px;padding:22px 24px}
+.done .next b{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--brass);margin-bottom:6px}
+.fallback{text-align:center;font-size:13px;color:var(--mute);margin-top:22px}
+
+footer{background:var(--night);color:rgba(243,239,231,.7);padding:56px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer b{display:block;font-family:var(--serif);font-weight:500;color:#f3efe7;font-size:17px;margin-bottom:6px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:860px){
+  .sec-head{grid-template-columns:1fr;gap:24px}
+  .sec-label{position:static}
+  .facts{grid-template-columns:1fr 1fr}
+  .fact:nth-child(3){padding-left:0;border-left:0}
+  .fact:nth-child(n+3){padding-top:18px}
+}
+@media (max-width:640px){
+  body{font-size:15.5px}
+  .wrap{padding:0 20px}
+  .top .wrap{height:58px}
+  .btn-top{display:none}
+  .hero{padding:118px 0 64px}
+  .hero p.lead{font-size:16px}
+  .staff{margin-top:52px}
+  .fact dd{font-size:18px}
+  section.block{padding:72px 0}
+  .terms,.steps-how{grid-template-columns:1fr}
+  .list li{grid-template-columns:44px 1fr;font-size:16px;padding:18px 0}
+  #apply{padding:72px 0 88px}
+  .card{padding:28px 20px 24px;border-radius:20px}
+  .sig{grid-template-columns:1fr}
+  .nav{flex-wrap:wrap;gap:12px}
+  .saved{order:3;width:100%;text-align:center}
+  .nav-r{width:100%}
+  .nav-r .btn{flex:1;justify-content:center}
+  .nav > .btn{flex:1;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body data-lang="ko">
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#">
+      <b class="ko-only">버지니아 한인연합감리교회</b>
+      <b class="en-only">Virginia Korean UMC</b>
+      <small>Suffolk, Virginia</small>
+    </a>
+    <div class="top-r">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-set-lang="ko" aria-pressed="true">한국어</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn-top" href="#apply"><span class="ko-only">지원하기</span><span class="en-only">Apply</span></a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow"><span class="ko-only">파트타임 성가대 지휘자 모집</span><span class="en-only">Now hiring · Part-time</span></div>
+    <h1 class="ko-only">새롭게 세워질 성가대를<br>함께 이끌어 갈 <em>지휘자</em>를 모십니다</h1>
+    <h1 class="en-only en-h">Help a new choir<br><i>find its voice.</i></h1>
+    <p class="lead ko-only">성가대원을 초대하고 격려하며, 음악으로 예배와 교회 공동체를 섬길 분을 기다립니다.</p>
+    <p class="lead en-only">Virginia Korean United Methodist Church is seeking a part-time Choir Director to build and lead a new choir, inviting and encouraging members and serving worship and the church community through music.</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href="#apply"><span class="ko-only">지원서 작성하기</span><span class="en-only">Start application</span> <span aria-hidden="true">→</span></a>
+      <a class="btn btn-ghost" href="#role"><span class="ko-only">모집 내용 보기</span><span class="en-only">About the role</span></a>
+    </div>
+    <div class="staff" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+    <dl class="facts">
+      <div class="fact"><dt><span class="ko-only">근무지</span><span class="en-only">Location</span></dt><dd>Suffolk, VA<small class="ko-only">버지니아주 서퍽</small><small class="en-only">Virginia</small></dd></div>
+      <div class="fact"><dt><span class="ko-only">형태</span><span class="en-only">Schedule</span></dt><dd><span class="ko-only">파트타임</span><span class="en-only">Part-time</span><small class="ko-only">주 약 10시간</small><small class="en-only">About 10 hrs / week</small></dd></div>
+      <div class="fact"><dt><span class="ko-only">보수</span><span class="en-only">Compensation</span></dt><dd>$250 <span class="ko-only">/ 주</span><span class="en-only">/ week</span><small class="ko-only">주 약 10시간 기준</small><small class="en-only">Based on ~10 hrs</small></dd></div>
+      <div class="fact"><dt><span class="ko-only">연간</span><span class="en-only">Annually</span></dt><dd><span class="ko-only">약</span><span class="en-only">~</span>$13,000<small class="ko-only">연중 52주 기준</small><small class="en-only">Based on 52 weeks</small></dd></div>
+    </dl>
+  </div>
+</section>
+
+<main>
+<section class="block" id="role">
+  <div class="wrap sec-head">
+    <div class="sec-label rv"><div class="num">01</div><h2 class="ko-only">주요 업무</h2><h2 class="en-only">Responsibilities</h2></div>
+    <div class="rv">
+      <ol class="list ko-only">
+        <li>성가대원을 모집하고 함께 성장하는 공동체를 세웁니다.</li>
+        <li>정기 연습을 계획하고 인도합니다.</li>
+        <li>담임목사와 협의하여 예배 주제와 성가대의 성장 단계에 맞는 음악을 선정하고 준비합니다.</li>
+        <li>협의된 주일 예배와 특별예배에서 성가대를 지휘합니다.</li>
+        <li>성가대원 및 예배 담당자와 소통하고 필요한 반주와 음악적 지원을 조율합니다.</li>
+      </ol>
+      <ol class="list en-only">
+        <li>Recruit choir members and nurture a growing choir community.</li>
+        <li>Plan and lead regular rehearsals.</li>
+        <li>In consultation with the pastor, select and prepare music suited to worship themes and the choir’s stage of growth.</li>
+        <li>Conduct the choir at agreed-upon Sunday and special worship services.</li>
+        <li>Communicate with choir members and worship leaders, and coordinate accompaniment and musical support as needed.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap sec-head">
+    <div class="sec-label rv"><div class="num">02</div><h2 class="ko-only">근무 조건</h2><h2 class="en-only">Position details</h2></div>
+    <dl class="terms rv">
+      <div class="term"><dt><span class="ko-only">근무지</span><span class="en-only">Location</span></dt><dd><span class="ko-only">버지니아주 서퍽</span><span class="en-only">Suffolk, Virginia</span></dd></div>
+      <div class="term"><dt><span class="ko-only">근무 형태</span><span class="en-only">Hours</span></dt><dd><span class="ko-only">파트타임, 주 약 10시간</span><span class="en-only">Part-time, about 10 hours per week</span></dd></div>
+      <div class="term wide"><dt><span class="ko-only">보수</span><span class="en-only">Compensation</span></dt><dd style="font-family:var(--serif);font-size:22px;color:var(--ink)"><span class="ko-only">주 $250</span><span class="en-only">$250 per week</span><small class="ko-only">주 약 10시간 기준 · 연중 52주 기준 약 $13,000</small><small class="en-only">For approximately 10 hours · approximately $13,000 annually based on 52 weeks</small></dd></div>
+      <div class="term wide"><dt><span class="ko-only">일정 협의</span><span class="en-only">Scheduling</span></dt><dd><span class="ko-only">연습 일정과 예배 담당 범위는 예배위원장 및 교회 리더들과 협의하며, 특별예배 등으로 추가 시간이 필요할 경우 사전에 협의합니다.</span><span class="en-only">Rehearsal schedules and worship responsibilities will be agreed upon with the chair of the worship committee and church leaders. Any additional time for special services will be discussed in advance.</span></dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap sec-head">
+    <div class="sec-label rv"><div class="num">03</div><h2 class="ko-only">지원 자격</h2><h2 class="en-only">Qualifications</h2></div>
+    <div class="rv">
+      <ol class="list ko-only">
+        <li>예수 그리스도를 믿고 사랑하며, 주님의 몸 된 교회를 음악으로 섬기고 성도들을 하나 되게 하는 일에 헌신하는 분</li>
+        <li>성가대, 합창단 또는 보컬 앙상블 지휘 경험이 있는 분</li>
+        <li>다양한 음악 경험을 가진 사람들을 인내심 있게 지도하고 책임감 있게 협력하며 소통할 수 있는 분</li>
+        <li><span>한국어와 영어 소통 능력, 피아노 또는 키보드 연주 능력 <span class="tag">우대</span></span></li>
+      </ol>
+      <ol class="list en-only">
+        <li>Faith in and love for Jesus Christ, and a commitment to serving Christ’s church through music and bringing the congregation together</li>
+        <li>Experience directing a church choir, choir, or vocal ensemble</li>
+        <li>Patience in guiding people with varied musical backgrounds, a responsible and collaborative attitude, and good communication skills</li>
+        <li><span>Korean and English communication skills; piano or keyboard skills <span class="tag">Preferred</span></span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap sec-head">
+    <div class="sec-label rv"><div class="num">04</div><h2 class="ko-only">지원 방법</h2><h2 class="en-only">How to apply</h2><p class="ko-only">두 가지를 모두 보내 주세요.</p><p class="en-only">Please complete both steps.</p></div>
+    <div class="steps-how rv">
+      <div class="how"><div class="k">STEP 1</div>
+        <h3 class="ko-only">온라인 지원서 작성</h3><h3 class="en-only">Complete the online form</h3>
+        <p class="ko-only">아래 지원서를 작성해 주세요. 지원 동기도 함께 적으실 수 있습니다.</p>
+        <p class="en-only">Fill out the application below. You may share your statement of interest in the form.</p>
+      </div>
+      <div class="how"><div class="k">STEP 2</div>
+        <h3 class="ko-only">이력서 이메일 제출</h3><h3 class="en-only">Email your résumé</h3>
+        <p class="ko-only">관련 음악 경력이나 경험을 담은 이력서 또는 요약을 <a class="mail" href="mailto:vkumc1983@gmail.com">vkumc1983@gmail.com</a>으로 보내 주세요.</p>
+        <p class="en-only">Email a résumé or summary of relevant musical experience to <a class="mail" href="mailto:vkumc1983@gmail.com">vkumc1983@gmail.com</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<section id="apply">
+  <div class="wrap">
+    <div class="app">
+      <div class="app-head rv">
+        <div class="eyebrow" style="color:var(--brass)"><span class="ko-only">지원서</span><span class="en-only">Application</span></div>
+        <h2 class="ko-only">성가대 지휘자 지원서</h2><h2 class="en-only">Choir Director Application</h2>
+        <p class="ko-only">약 10~15분 소요 · 작성 중인 내용은 이 기기에 자동 저장됩니다</p>
+        <p class="en-only">About 10–15 minutes · Your progress is saved on this device</p>
+      </div>
+
+      <div id="progWrap">
+        <div class="progress" id="progress"></div>
+        <div class="prog-meta"><span id="progLabel"></span><span id="progCount"></span></div>
+      </div>
+
+      <form class="card" id="appForm" novalidate>
+        <div id="steps"></div>
+        <div class="err-box" id="errBox"></div>
+        <div class="nav" id="nav">
+          <button type="button" class="btn btn-line" id="prevBtn"><span aria-hidden="true">←</span> <span class="ko-only">이전</span><span class="en-only">Back</span></button>
+          <span class="saved" id="saved"></span>
+          <div class="nav-r">
+            <button type="button" class="btn btn-dark" id="nextBtn"><span class="ko-only">다음</span><span class="en-only">Next</span> <span aria-hidden="true">→</span></button>
+            <button type="submit" class="btn btn-dark" id="submitBtn" hidden><span class="ko-only">지원서 제출</span><span class="en-only">Submit application</span></button>
+          </div>
+        </div>
+
+        <div class="done" id="done">
+          <div class="mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+          <h3 class="ko-only">지원서가 제출되었습니다</h3><h3 class="en-only">Thank you for applying</h3>
+          <p class="ko-only">버지니아 한인연합감리교회에 관심을 가지고 지원해 주셔서 감사합니다.</p>
+          <p class="en-only">Thank you for your interest in serving at Virginia Korean United Methodist Church.</p>
+          <div class="next">
+            <b><span class="ko-only">마지막 단계</span><span class="en-only">One last step</span></b>
+            <p class="ko-only" style="margin:0 0 14px">관련 음악 경력이나 경험을 담은 이력서 또는 요약을 이메일로 보내 주세요.</p>
+            <p class="en-only" style="margin:0 0 14px">Please email a résumé or summary of your relevant musical experience.</p>
+            <a class="btn btn-dark" id="mailBtn" href="mailto:vkumc1983@gmail.com"><span class="ko-only">이력서 보내기</span><span class="en-only">Email résumé</span> · vkumc1983@gmail.com</a>
+          </div>
+        </div>
+      </form>
+      <p class="fallback"><span class="ko-only">이 페이지에서 제출이 어려우시면</span><span class="en-only">Having trouble?</span> <a href="https://docs.google.com/forms/d/e/1FAIpQLScTCrgihcaFoEfB1WjRUZklurmf5FYtcwUvaNB5_oreUl3IkQ/viewform" target="_blank" rel="noopener"><span class="ko-only">원본 지원서(구글 설문지)로 작성하기</span><span class="en-only">Use the original Google Form</span></a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b class="ko-only">버지니아 한인연합감리교회</b><b class="en-only">Virginia Korean United Methodist Church</b>5701 Lee Farm Ln, Suffolk, VA 23435</div>
+    <div><span class="ko-only">문의</span><span class="en-only">Contact</span> · <a href="mailto:vkumc1983@gmail.com">vkumc1983@gmail.com</a></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+const FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLScTCrgihcaFoEfB1WjRUZklurmf5FYtcwUvaNB5_oreUl3IkQ/formResponse";
+const STORE = "vkumc-choir-app-v1";
+const LS = (()=>{ try{ const k="__t"; localStorage.setItem(k,"1"); localStorage.removeItem(k); return localStorage; }catch(e){ const m={}; return {getItem:k=>k in m?m[k]:null,setItem:(k,v)=>{m[k]=String(v)},removeItem:k=>{delete m[k]}}; } })();
+
+const STEPS = [
+ {ko:"기본 정보", en:"Basic Information", subKo:"연락 가능한 정보를 적어 주세요.", subEn:"How we can reach you.", fields:[
+  {id:"1781500597", t:"text", req:1, ko:"성함", en:"Full name", ac:"name"},
+  {id:"1640447617", t:"email", req:1, ko:"이메일", en:"Email address", ac:"email"},
+  {id:"297979220", t:"tel", req:1, ko:"전화번호", en:"Phone number", ac:"tel"},
+  {id:"1072771603", t:"text", req:0, ko:"현재 거주하고 계신 도시", en:"Current city of residence", ac:"address-level2"}
+ ]},
+ {ko:"음악 교육과 지휘 경험", en:"Musical Education and Conducting Experience", subKo:"", subEn:"", fields:[
+  {id:"2049853027", t:"area", req:0, ko:"음악 교육이나 훈련의 배경을 간단히 소개해 주세요. 학교, 전공, 학위, 개인적인 음악 공부와 관련 경험을 자유롭게 적어 주세요.", en:"Please briefly describe your musical education or training, including any school, major, degree, independent study, or relevant experience."},
+  {id:"682409500", t:"area", req:1, ko:"성가대, 합창단 또는 보컬 앙상블을 지휘한 경험을 소개해 주세요. 단체, 기간, 담당한 역할과 주요 활동을 적어 주시면 감사하겠습니다.", en:"Please describe your experience conducting a church choir, choir, or vocal ensemble. Include the organization, dates, your role, and key activities."},
+  {id:"169511991", t:"area", req:0, ko:"성가대원을 모집하고 음악 경험이 다양한 분들과 함께 성장하는 공동체를 세우기 위해 어떤 방법으로 지도하고 격려하시겠습니까?", en:"How would you recruit choir members and guide and encourage people with varied musical backgrounds to build a growing community?"}
+ ]},
+ {ko:"음악 사역과 협력", en:"Music Ministry and Collaboration", subKo:"", subEn:"", fields:[
+  {id:"1907798762", t:"area", req:0, ko:"한국어와 영어로 소통하실 수 있는 정도를 간단히 설명해 주세요. 두 언어 사용 능력은 우대 사항입니다.", en:"Please describe your ability to communicate in Korean and English. Bilingual communication is preferred."},
+  {id:"1208362928", t:"area", req:0, ko:"예배 주제와 성가대의 성장 단계에 맞는 찬양곡을 선정하고 준비할 때 어떤 점을 중요하게 생각하십니까? 목회자와 성가대원들과 협력하는 방법도 나누어 주세요.", en:"What would you consider when selecting and preparing music suited to worship themes and the choir’s stage of growth? Please also describe how you would collaborate with the pastor and choir members."},
+  {id:"1430547167", t:"area", req:0, ko:"피아노, 키보드 또는 다른 악기 연주 경험이 있으시면 소개해 주세요.", en:"Please share any experience playing piano, keyboard, or another instrument."}
+ ]},
+ {ko:"신앙과 지원 동기", en:"Faith and Motivation", subKo:"", subEn:"", fields:[
+  {id:"1026559345", t:"area", req:1, ko:"버지니아 한인연합감리교회 성가대 지휘자로 지원하신 이유와 음악을 통한 예배 사역에 대한 마음을 나누어 주세요.", en:"Why are you applying to be Choir Director at Virginia Korean United Methodist Church? Please share your sense of calling or interest in worship ministry through music."},
+  {id:"1436995600", t:"area", req:1, ko:"본인의 기독교 신앙과 현재 또는 이전 교회 공동체 및 음악 사역 경험에 대해 간단히 나누어 주세요.", en:"Please briefly share about your Christian faith and your current or past experience in a church community or music ministry."}
+ ]},
+ {ko:"근무 가능 여부", en:"Availability", subKo:"", subEn:"", fields:[
+  {id:"1549413798", t:"radio", req:1, ko:"이 직책은 주 약 10시간의 파트타임 사역입니다. 연습 일정과 주일 및 특별예배 담당 범위는 예배위원장 및 교회 리더들과 협의합니다. 맡은 사역과 정해진 일정을 책임감 있게 감당하실 수 있습니까?", en:"This part-time role is approximately 10 hours per week. Rehearsal schedules and Sunday and special worship responsibilities will be discussed with the chair of the worship committee and church leaders. Can you take responsibility for and reliably fulfill these commitments?",
+   opts:["예, 가능합니다. | Yes, I can.","아니요, 어렵습니다. | No, I cannot."]},
+  {id:"1599489056", t:"radio", req:0, ko:"근무 시작 시점에 관하여 해당하는 항목을 선택해 주세요.", en:"Please select the option that best describes when you could start.",
+   opts:["곧 시작할 수 있습니다. | I can start soon.","시작 시점을 협의하고 싶습니다. | I would like to discuss a start date.","현재는 시작하기 어렵습니다. | I am unable to start at this time."]}
+ ]},
+ {ko:"추천인 및 추가 정보", en:"References and Additional Information", subKo:"모두 선택 사항입니다.", subEn:"All optional.", fields:[
+  {id:"1976774307", t:"area", req:0, ko:"신앙 추천인: 지원자님의 기독교 신앙과 교회 공동체에서의 삶에 대해 추천해 주실 수 있는 분의 성함, 지원자님과의 관계, 연락처를 적어 주세요.", en:"Faith reference: Please provide the name, relationship, and contact information of someone who can speak to your Christian faith and life in a church community.", rows:3},
+  {id:"1990222563", t:"area", req:0, ko:"음악사역 추천인: 지원자님의 음악적 역량, 지휘 또는 음악사역 경험에 대해 추천해 주실 수 있는 분의 성함, 지원자님과의 관계, 연락처를 적어 주세요.", en:"Music ministry reference: Please provide the name, relationship, and contact information of someone who can speak to your musical abilities or conducting or music ministry experience.", rows:3},
+  {id:"1013957407", t:"area", req:0, ko:"지원과 관련하여 추가로 나누고 싶은 내용, 가능한 근무 일정이나 시작 시점, 궁금하신 점이 있으시면 자유롭게 적어 주세요.", en:"Please share any additional information, your availability or possible start date, or questions about your application."}
+ ]},
+ {ko:"확인 및 제출", en:"Confirmation and Submission", subKo:"", subEn:"", fields:[
+  {id:"1357847628", t:"check", req:1, ko:"위에 작성한 내용이 제가 아는 한 사실이고 정확함을 확인합니다. 추천인을 기재한 경우, 교회가 지원 과정에서 기재하신 추천인에게 연락하는 것에 동의하십니까?", en:"I confirm that the information above is true and accurate to the best of my knowledge. If I have provided references, I agree that the church may contact them as part of the application process. Do you confirm and agree?",
+   opts:["예, 확인하고 동의합니다. | Yes, I confirm and agree."]},
+  {id:"643564065", t:"sig", req:1, ko:"작성 날짜와 성함을 입력해 주세요. 입력하신 성함은 위 내용이 사실임을 확인하는 전자 서명으로 사용됩니다.", en:"Please enter today’s date and your full name. Your typed name will serve as your electronic signature confirming the information above."}
+ ]}
+];
+
+const M = {
+  req:{ko:"필수 항목입니다.", en:"This field is required."},
+  email:{ko:"이메일 주소를 확인해 주세요.", en:"Please enter a valid email address."},
+  opt:{ko:"선택", en:"Optional"},
+  step:{ko:"단계", en:"Step"},
+  saved:{ko:"자동 저장됨", en:"Saved on this device"},
+  sending:{ko:"제출 중…", en:"Submitting…"},
+  fail:{ko:"제출 중 문제가 생겼습니다. 인터넷 연결을 확인한 뒤 다시 시도해 주세요. 계속 안 되면 아래 원본 지원서 링크를 이용해 주세요.", en:"Something went wrong. Please check your connection and try again, or use the original Google Form link below."},
+  date:{ko:"날짜", en:"Date"}, name:{ko:"성함 (전자 서명)", en:"Full name (signature)"}
+};
+let lang = LS.getItem(STORE+"-lang") || ((navigator.language||"ko").toLowerCase().startsWith("ko") ? "ko" : "en");
+let cur = 0;
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const split = o => { const [k,e] = o.split(" | "); return {ko:k, en:e}; };
+
+function render(){
+  const host = $("#steps");
+  host.innerHTML = STEPS.map((s,i) => `
+   <fieldset class="step" data-i="${i}" style="border:0;margin:0;padding:0;min-width:0">
+     <h3 class="step-title"><span class="ko-only">${s.ko}</span><span class="en-only">${s.en}</span></h3>
+     <p class="step-sub">${s.subKo?`<span class="ko-only">${s.subKo}</span><span class="en-only">${s.subEn}</span>`:`<span class="ko-only">* 표시는 필수 항목입니다.</span><span class="en-only">* indicates a required field.</span>`}</p>
+     ${s.fields.map(f => fieldHTML(f)).join("")}
+   </fieldset>`).join("");
+  $("#progress").innerHTML = STEPS.map(()=>"<i></i>").join("");
+}
+function qLabel(f, forId){
+  const mark = f.req ? '<span class="req" aria-hidden="true">*</span>' : `<span class="opt">(<span class="ko-only">${M.opt.ko}</span><span class="en-only">${M.opt.en}</span>)</span>`;
+  const inner = `<span class="ko-only">${esc(f.ko)}</span><span class="en-only">${esc(f.en)}</span>${mark}`;
+  return forId ? `<label class="q" for="${forId}">${inner}</label>` : `<div class="q" id="q${f.id}">${inner}</div>`;
+}
+function errMsg(){ return `<div class="msg"><span class="ko-only">${M.req.ko}</span><span class="en-only">${M.req.en}</span></div>`; }
+function fieldHTML(f){
+  const nm = "entry."+f.id, req = f.req ? "required" : "";
+  if (f.t==="area") return `<div class="field" data-f="${f.id}">${qLabel(f,"i"+f.id)}<textarea id="i${f.id}" name="${nm}" rows="${f.rows||5}" ${req}></textarea>${errMsg()}</div>`;
+  if (f.t==="text"||f.t==="email"||f.t==="tel") return `<div class="field" data-f="${f.id}">${qLabel(f,"i"+f.id)}<input id="i${f.id}" type="${f.t}" name="${nm}" autocomplete="${f.ac||"off"}" ${f.t==="tel"?'inputmode="tel"':""} ${req}>${f.t==="email"?`<div class="msg"><span class="ko-only">${M.email.ko}</span><span class="en-only">${M.email.en}</span></div>`:errMsg()}</div>`;
+  if (f.t==="radio"||f.t==="check"){
+    const type = f.t==="radio" ? "radio" : "checkbox";
+    return `<div class="field" data-f="${f.id}" role="${type==="radio"?"radiogroup":"group"}" aria-labelledby="q${f.id}">${qLabel(f)}<div class="choices">${f.opts.map(o=>{const t=split(o);return `<label class="choice ${type==="checkbox"?"cb":""}"><input type="${type}" name="${nm}" value="${esc(o)}"><span class="dot"></span><span><span class="ko-only">${esc(t.ko)}</span><span class="en-only">${esc(t.en)}</span></span></label>`}).join("")}</div>${errMsg()}</div>`;
+  }
+  if (f.t==="sig") return `<div class="field" data-f="${f.id}">${qLabel(f)}<div class="sig"><input type="date" id="sigDate" aria-label="Date" required><input type="text" id="sigName" autocomplete="name" aria-label="Full name" placeholder="" required></div>${errMsg()}</div>`;
+}
+
+function setLang(l){
+  lang = l; document.body.dataset.lang = l; document.documentElement.lang = l;
+  LS.setItem(STORE+"-lang", l);
+  document.querySelectorAll("[data-set-lang]").forEach(b => b.setAttribute("aria-pressed", b.dataset.setLang===l));
+  const n = $("#sigName"); if (n) n.placeholder = M.name[l];
+  updateProg();
+}
+function updateProg(){
+  document.querySelectorAll("#progress i").forEach((el,i)=>el.classList.toggle("on", i<=cur));
+  $("#progLabel").innerHTML = `<b>${STEPS[cur][lang]}</b>`;
+  $("#progCount").textContent = `${M.step[lang]} ${cur+1} / ${STEPS.length}`;
+}
+function show(i, scroll){
+  cur = i;
+  document.querySelectorAll(".step").forEach(s => s.classList.toggle("active", +s.dataset.i===i));
+  $("#prevBtn").style.visibility = i===0 ? "hidden" : "visible";
+  $("#nextBtn").hidden = i===STEPS.length-1;
+  $("#submitBtn").hidden = i!==STEPS.length-1;
+  $("#errBox").style.display = "none";
+  updateProg();
+  if (scroll) document.getElementById("apply").scrollIntoView({behavior:"smooth", block:"start"});
+}
+function validStep(i){
+  let ok = true, first = null;
+  STEPS[i].fields.forEach(f=>{
+    const box = document.querySelector(`[data-f="${f.id}"]`); let v = true;
+    if (f.t==="radio"||f.t==="check") v = !f.req || !!box.querySelector("input:checked");
+    else if (f.t==="sig") v = !!$("#sigDate").value && $("#sigName").value.trim().length>0;
+    else { const el = box.querySelector("input,textarea"); const val = el.value.trim();
+      v = (!f.req || val.length>0) && (f.t!=="email" || !val || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val)); }
+    box.classList.toggle("invalid", !v);
+    if (!v){ ok = false; if(!first) first = box; }
+  });
+  if (first){ first.scrollIntoView({behavior:"smooth", block:"center"}); const el = first.querySelector("input,textarea"); el && setTimeout(()=>el.focus({preventScroll:true}),350); }
+  return ok;
+}
+
+/* draft autosave */
+let saveT;
+function collect(){
+  const d = {};
+  document.querySelectorAll("#appForm input, #appForm textarea").forEach(el=>{
+    if (el.type==="radio"||el.type==="checkbox"){ if (el.checked) d[el.name+"::"+el.value]=1; }
+    else if (el.name || el.id) d[el.name||el.id] = el.value;
+  });
+  d.__step = cur; return d;
+}
+function save(){
+  clearTimeout(saveT);
+  saveT = setTimeout(()=>{ try{ LS.setItem(STORE, JSON.stringify(collect())); $("#saved").textContent = M.saved[lang]; }catch(e){} }, 400);
+}
+function restore(){
+  let d; try{ d = JSON.parse(LS.getItem(STORE)||"null"); }catch(e){}
+  if (!d) return 0;
+  document.querySelectorAll("#appForm input, #appForm textarea").forEach(el=>{
+    if (el.type==="radio"||el.type==="checkbox") el.checked = !!d[el.name+"::"+el.value];
+    else { const k = el.name||el.id; if (d[k]!=null) el.value = d[k]; }
+  });
+  return Math.min(+d.__step||0, STEPS.length-1);
+}
+
+async function submit(e){
+  e.preventDefault();
+  if (!validStep(cur)) return;
+  for (let i=0;i<STEPS.length;i++){ if(!validStep(i)){ show(i,true); validStep(i); return; } }
+  const body = new URLSearchParams();
+  STEPS.forEach(s=>s.fields.forEach(f=>{
+    const nm = "entry."+f.id;
+    if (f.t==="radio"||f.t==="check") document.querySelectorAll(`[name="${nm}"]:checked`).forEach(el=>body.append(nm, el.value));
+    else if (f.t==="sig") body.append(nm, `${$("#sigDate").value} / ${$("#sigName").value.trim()}`);
+    else { const v = document.getElementById("i"+f.id).value.trim(); if (v) body.append(nm, v); }
+  }));
+  body.append("pageHistory", STEPS.map((_,i)=>i).concat(STEPS.length).join(","));
+  const btn = $("#submitBtn"), label = btn.innerHTML;
+  btn.disabled = true; btn.textContent = M.sending[lang];
+  try{
+    await fetch(FORM_URL, {method:"POST", mode:"no-cors", body});
+    LS.removeItem(STORE);
+    const name = $("#sigName").value.trim();
+    const subj = encodeURIComponent(`[성가대 지휘자 지원 / Choir Director Application] ${name} - 이력서 Résumé`);
+    $("#mailBtn").href = `mailto:vkumc1983@gmail.com?subject=${subj}`;
+    $("#steps").style.display = "none"; $("#nav").style.display = "none"; $("#progWrap").style.display = "none";
+    $("#done").style.display = "block";
+    document.getElementById("apply").scrollIntoView({behavior:"smooth", block:"start"});
+  }catch(err){
+    $("#errBox").textContent = M.fail[lang]; $("#errBox").style.display = "block";
+    btn.disabled = false; btn.innerHTML = label;
+  }
+}
+
+render();
+const today = new Date(); const pad = n=>String(n).padStart(2,"0");
+$("#sigDate").value = `${today.getFullYear()}-${pad(today.getMonth()+1)}-${pad(today.getDate())}`;
+const startAt = restore();
+setLang(lang);
+show(startAt, false);
+$("#nextBtn").onclick = ()=>{ if (validStep(cur)){ show(cur+1, true); save(); } };
+$("#prevBtn").onclick = ()=>{ show(cur-1, true); save(); };
+$("#appForm").addEventListener("submit", submit);
+$("#appForm").addEventListener("input", e=>{ const b = e.target.closest(".field"); if (b && b.classList.contains("invalid")) b.classList.remove("invalid"); save(); });
+$("#appForm").addEventListener("change", save);
+$("#i1781500597").addEventListener("change", e=>{ const n=$("#sigName"); if(!n.value) n.value = e.target.value; });
+document.querySelectorAll("[data-set-lang]").forEach(b=>b.onclick=()=>setLang(b.dataset.setLang));
+
+/* header + reveal */
+const top = $("#top"); const onS = ()=> top.classList.toggle("solid", scrollY > window.innerHeight*0.55); onS(); addEventListener("scroll", onS, {passive:true});
+const io = new IntersectionObserver(es=>es.forEach(x=>{ if(x.isIntersecting){ x.target.classList.add("in"); io.unobserve(x.target);} }), {threshold:.12});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+})();
+</script>
+</body>
+</html>
